@@ -1,0 +1,31 @@
+{
+  "messages": "messages_R_with_politeness.csv",
+  "nodes": "node_metrics.csv",
+  "dyads": "dyadic_metrics.csv",
+  "chunksize": 150000,
+  "sample_frac": 1.0,
+  "seed": 42,
+  "max_rows": 0,
+  "dyad_rows": 3116220,
+  "unique_messages": 495522,
+  "strategies": [
+    "bald_on_record",
+    "positive_politeness",
+    "negative_politeness",
+    "off_record"
+  ],
+  "x_cols": [
+    "R_calc",
+    "z_Distance_index",
+    "z_P_relative",
+    "z_log_tie_strength",
+    "same_community",
+    "z_power_s",
+    "is_request"
+  ],
+  "weight": "w_msg = 1 / n_recipients(message_id)",
+  "top_communities": 20,
+  "min_comm_pair_n": 80,
+  "min_bin_n_eff": 120,
+  "rolling_months": 3
+}
